@@ -96,6 +96,4 @@ xTorr/
 This project is licensed under the MIT License - see the `LICENSE` file for details.
 
 ## Acknowledgments
-
-*   This project was built as part of the "Build your own BitTorrent client" challenge on CodeCrafters.
 *   Inspired by the technical details outlined in the original BitTorrent Protocol Specification (BEP-0003).
